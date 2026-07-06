@@ -1,0 +1,10 @@
+*.pem
+*.ppk
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
